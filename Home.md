@@ -2,6 +2,8 @@
 
 CodexMeter is a tiny ESP32-S3 desk display for [Codex](https://github.com/openai/codex) usage monitoring, paired with a cross-platform host daemon and an iOS companion app.
 
+> 📋 **[Project Board](https://github.com/users/BlockedPath/projects/3)** — see what's in progress and planned
+
 ---
 
 ## What Is CodexMeter?

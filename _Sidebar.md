@@ -24,4 +24,5 @@
 **External**
 - [Main README](../blob/main/README.md)
 - [System Reference](../blob/main/systm.md)
+- [Project Board](https://github.com/users/BlockedPath/projects/3)
 - [Issues](https://github.com/BlockedPath/CodexMeter/issues)
